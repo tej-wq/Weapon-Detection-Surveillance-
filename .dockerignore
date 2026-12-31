@@ -1,0 +1,20 @@
+.git
+.venv
+venv
+weapon_env
+**/__pycache__
+*.py[cod]
+.pytest_cache
+.env
+.env.*
+!.env.example
+dataset/
+Yolo Weapon Detection.v1-weapons-2100-4000.yolov8/
+*.zip
+runs/
+detection_system.db
+uploads/
+processed_videos/
+processed_images/
+generated_reports_files/
+tests/

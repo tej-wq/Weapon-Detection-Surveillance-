@@ -1,0 +1,94 @@
+{
+  "dataset_path": "D:\\weapon detecton system yolo\\dataset",
+  "yaml_path": "D:\\weapon detecton system yolo\\dataset\\data.yaml",
+  "yaml_found": true,
+  "status": "VALID",
+  "classes_count": 5,
+  "declared_nc": 5,
+  "classes": [
+    "Rifle",
+    "knife",
+    "pistol",
+    "shot-gun",
+    "submachine-gun"
+  ],
+  "class_distribution": {
+    "Rifle": 390,
+    "knife": 785,
+    "pistol": 1111,
+    "shot-gun": 36,
+    "submachine-gun": 19
+  },
+  "expected_weapon_classes": [
+    "Rifle",
+    "knife",
+    "pistol",
+    "shot-gun",
+    "submachine-gun"
+  ],
+  "training_allowed": true,
+  "configured_splits": {
+    "train": {
+      "yaml_key": "train",
+      "raw_value": "train/images",
+      "path": "D:\\weapon detecton system yolo\\dataset\\train\\images",
+      "exists": true
+    },
+    "valid": {
+      "yaml_key": "val",
+      "raw_value": "valid/images",
+      "path": "D:\\weapon detecton system yolo\\dataset\\valid\\images",
+      "exists": true
+    },
+    "test": {
+      "yaml_key": "test",
+      "raw_value": "test/images",
+      "path": "D:\\weapon detecton system yolo\\dataset\\test\\images",
+      "exists": true
+    }
+  },
+  "splits": {
+    "train": {
+      "images": 1478,
+      "labels": 1478,
+      "missing_labels": 0,
+      "invalid_images": 0,
+      "invalid_labels": 0,
+      "orphan_labels": 0,
+      "empty_labels": 55,
+      "bbox_annotations": 1618,
+      "polygon_annotations": 41
+    },
+    "valid": {
+      "images": 316,
+      "labels": 316,
+      "missing_labels": 0,
+      "invalid_images": 0,
+      "invalid_labels": 0,
+      "orphan_labels": 0,
+      "empty_labels": 12,
+      "bbox_annotations": 329,
+      "polygon_annotations": 4
+    },
+    "test": {
+      "images": 318,
+      "labels": 318,
+      "missing_labels": 0,
+      "invalid_images": 0,
+      "invalid_labels": 0,
+      "orphan_labels": 0,
+      "empty_labels": 14,
+      "bbox_annotations": 349,
+      "polygon_annotations": 0
+    }
+  },
+  "total_images": 2112,
+  "total_labels": 2112,
+  "duplicate_groups": 0,
+  "cross_split_leakage": 0,
+  "warnings": [],
+  "background_images_total": 81,
+  "isolated_unlabeled_count": 0,
+  "isolated_unlabeled_files": [],
+  "quality_report_path": "D:\\weapon detecton system yolo\\dataset\\dataset_quality_report.json"
+}

@@ -1,0 +1,32 @@
+# AI-POWERED OBJECT DETECTION SYSTEM DEPENDENCIES
+# Python 3.12 / 3.13 Compatible
+
+# Core Web Framework & Server
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+python-multipart>=0.0.9
+jinja2>=3.1.3
+pydantic>=2.6.0
+
+# Deep Learning, Computer Vision & YOLO
+ultralytics>=8.1.0
+torch>=2.1.0
+torchvision>=0.16.0
+opencv-python>=4.9.0
+pillow>=10.2.0
+
+# Numerical, Scientific & Data Handling
+numpy>=1.26.0
+pandas>=2.2.0
+pyyaml>=6.0.1
+matplotlib>=3.8.0
+
+# Report Generation & Utilities
+fpdf2>=2.7.8
+requests>=2.31.0
+psutil>=5.9.8
+python-dotenv>=1.0.0
+
+# Test suite
+pytest>=8.0.0
+httpx>=0.27.0

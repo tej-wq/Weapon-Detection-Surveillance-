@@ -1,0 +1,30 @@
+services:
+  object-detection-system:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ai_object_detection_app
+    restart: unless-stopped
+    ports:
+      - "${HOST_PORT:-8000}:8000"
+    environment:
+      HOST: 0.0.0.0
+      PORT: 8000
+      LOG_LEVEL: INFO
+      EXECUTION_DEVICE: cpu
+      ALLOWED_ORIGINS: ${ALLOWED_ORIGINS:-http://localhost:8000,http://127.0.0.1:8000}
+    volumes:
+      - ./detection_system.db:/app/detection_system.db
+      - ./uploads:/app/uploads
+      - ./processed_videos:/app/processed_videos
+      - ./processed_images:/app/processed_images
+      - ./generated_reports_files:/app/generated_reports_files
+      - ./runs:/app/runs
+      - ./dataset:/app/dataset:ro
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+

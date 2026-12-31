@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="760" viewBox="0 0 1360 760" role="img" aria-labelledby="title description">
+  <title id="title">YOLO object detection workflow in this project</title>
+  <desc id="description">Project workflow from an uploaded image, video, or webcam frame through YOLOv8, YOLO11, or ensemble inference to detection results and the application dashboard.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#164e8a"/>
+    </marker>
+    <marker id="return-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563a6"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #17365d; }
+      .title { font-size: 30px; font-weight: 700; }
+      .subtitle { font-size: 15px; fill: #42617f; }
+      .card-title { font-size: 17px; font-weight: 700; }
+      .body { font-size: 14px; }
+      .small { font-size: 12px; fill: #42617f; }
+      .strong { font-size: 13px; font-weight: 700; }
+    </style>
+  </defs>
+  <rect width="1360" height="760" fill="#f3f7fc"/>
+  <text x="54" y="58" class="title">YOLO Object Detection — Project Workflow</text>
+  <text x="54" y="86" class="subtitle">From an image, video, or webcam frame to detections shown in the application.</text>
+
+  <g fill="none" stroke="#164e8a" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M248 260 H282"/>
+    <path d="M510 260 H544"/>
+    <path d="M796 260 H830"/>
+    <path d="M1072 260 H1106"/>
+  </g>
+
+  <g>
+    <rect x="44" y="164" width="204" height="192" rx="14" fill="#fff" stroke="#5487bd" stroke-width="2"/>
+    <rect x="44" y="164" width="204" height="43" rx="14" fill="#d9eaff"/>
+    <path d="M44 193 V207 H248 V193" fill="#d9eaff"/>
+    <text x="146" y="192" text-anchor="middle" class="card-title">Input Source</text>
+    <rect x="66" y="222" width="66" height="55" rx="7" fill="#eaf4ff" stroke="#8ab6e2"/>
+    <path d="M74 267 L91 245 L103 256 L115 238 L125 267 Z" fill="#8ab6e2"/>
+    <text x="153" y="242" class="body">Image upload</text>
+    <text x="153" y="263" class="body">Video upload</text>
+    <text x="153" y="284" class="body">Webcam frame</text>
+    <text x="146" y="326" text-anchor="middle" class="small">One image or a sequence of frames</text>
+  </g>
+
+  <g>
+    <rect x="282" y="164" width="228" height="192" rx="14" fill="#fff" stroke="#5487bd" stroke-width="2"/>
+    <rect x="282" y="164" width="228" height="43" rx="14" fill="#d9eaff"/>
+    <path d="M282 193 V207 H510 V193" fill="#d9eaff"/>
+    <text x="396" y="192" text-anchor="middle" class="card-title">Choose Model</text>
+    <rect x="307" y="222" width="178" height="34" rx="7" fill="#edf5ff"/>
+    <text x="396" y="244" text-anchor="middle" class="strong">YOLOv8 Nano</text>
+    <rect x="307" y="265" width="178" height="34" rx="7" fill="#edf5ff"/>
+    <text x="396" y="287" text-anchor="middle" class="strong">YOLO11 Nano</text>
+    <text x="396" y="326" text-anchor="middle" class="small">Ensemble or custom model if available</text>
+  </g>
+
+  <g>
+    <rect x="544" y="164" width="252" height="192" rx="14" fill="#fff" stroke="#5487bd" stroke-width="2"/>
+    <rect x="544" y="164" width="252" height="43" rx="14" fill="#d9eaff"/>
+    <path d="M544 193 V207 H796 V193" fill="#d9eaff"/>
+    <text x="670" y="192" text-anchor="middle" class="card-title">YOLO Inference</text>
+    <rect x="572" y="222" width="196" height="34" rx="7" fill="#edf5ff"/>
+    <text x="670" y="244" text-anchor="middle" class="strong">Image preprocessing</text>
+    <rect x="572" y="265" width="196" height="34" rx="7" fill="#edf5ff"/>
+    <text x="670" y="287" text-anchor="middle" class="strong">Backbone + feature neck</text>
+    <rect x="572" y="308" width="196" height="30" rx="7" fill="#edf5ff"/>
+    <text x="670" y="328" text-anchor="middle" class="strong">Detection head</text>
+  </g>
+
+  <g>
+    <rect x="830" y="164" width="242" height="192" rx="14" fill="#fff" stroke="#5487bd" stroke-width="2"/>
+    <rect x="830" y="164" width="242" height="43" rx="14" fill="#d9eaff"/>
+    <path d="M830 193 V207 H1072 V193" fill="#d9eaff"/>
+    <text x="951" y="192" text-anchor="middle" class="card-title">Detection Results</text>
+    <rect x="856" y="222" width="190" height="34" rx="7" fill="#edf5ff"/>
+    <text x="951" y="244" text-anchor="middle" class="body">Object class / label</text>
+    <rect x="856" y="265" width="190" height="34" rx="7" fill="#edf5ff"/>
+    <text x="951" y="287" text-anchor="middle" class="body">Bounding-box coordinates</text>
+    <rect x="856" y="308" width="190" height="30" rx="7" fill="#edf5ff"/>
+    <text x="951" y="328" text-anchor="middle" class="body">Confidence score</text>
+  </g>
+
+  <g>
+    <rect x="1106" y="164" width="210" height="192" rx="14" fill="#fff" stroke="#5487bd" stroke-width="2"/>
+    <rect x="1106" y="164" width="210" height="43" rx="14" fill="#d9eaff"/>
+    <path d="M1106 193 V207 H1316 V193" fill="#d9eaff"/>
+    <text x="1211" y="192" text-anchor="middle" class="card-title">Application</text>
+    <text x="1211" y="244" text-anchor="middle" class="body">FastAPI backend</text>
+    <text x="1211" y="272" text-anchor="middle" class="body">Dashboard display</text>
+    <text x="1211" y="300" text-anchor="middle" class="body">History and reports</text>
+    <text x="1211" y="332" text-anchor="middle" class="small">Image, video, webcam workflows</text>
+  </g>
+
+  <path d="M1211 356 V405 Q1211 425 1191 425 H169 Q149 425 149 445" fill="none" stroke="#2563a6" stroke-width="3" marker-end="url(#return-arrow)"/>
+
+  <g>
+    <rect x="104" y="445" width="1152" height="245" rx="18" fill="#fff" stroke="#5487bd" stroke-width="2"/>
+    <rect x="104" y="445" width="1152" height="45" rx="18" fill="#d9eaff"/>
+    <path d="M104 475 V490 H1256 V475" fill="#d9eaff"/>
+    <text x="680" y="475" text-anchor="middle" class="card-title">Final Output in Your Project</text>
+
+    <rect x="136" y="515" width="570" height="144" rx="10" fill="#e9f2fb" stroke="#b6cee6"/>
+    <rect x="164" y="532" width="305" height="111" rx="6" fill="#dbe8f5" stroke="#98b3cf"/>
+    <path d="M177 627 L227 573 L273 610 L326 553 L372 603 L417 570 L456 625 Z" fill="#b4cbe0"/>
+    <rect x="213" y="561" width="78" height="54" fill="none" stroke="#1b9a59" stroke-width="3"/>
+    <rect x="323" y="549" width="81" height="65" fill="none" stroke="#7b61a8" stroke-width="3"/>
+    <text x="510" y="552" class="strong">Annotated result</text>
+    <text x="510" y="576" class="body">Image with detected boxes</text>
+    <text x="510" y="600" class="body">Optional detection heatmap</text>
+    <text x="510" y="628" class="small">Illustrative preview, not a live detection</text>
+
+    <g>
+      <circle cx="756" cy="535" r="8" fill="#31a66a"/>
+      <path d="M752 535 L755 538 L761 531" fill="none" stroke="#fff" stroke-width="2"/>
+      <text x="776" y="540" class="body">Detected classes and confidence</text>
+      <circle cx="756" cy="570" r="8" fill="#31a66a"/>
+      <path d="M752 570 L755 573 L761 566" fill="none" stroke="#fff" stroke-width="2"/>
+      <text x="776" y="575" class="body">Bounding-box details</text>
+      <circle cx="756" cy="605" r="8" fill="#31a66a"/>
+      <path d="M752 605 L755 608 L761 601" fill="none" stroke="#fff" stroke-width="2"/>
+      <text x="776" y="610" class="body">Detection history in the database</text>
+      <circle cx="756" cy="640" r="8" fill="#31a66a"/>
+      <path d="M752 640 L755 643 L761 636" fill="none" stroke="#fff" stroke-width="2"/>
+      <text x="776" y="645" class="body">Available PDF / CSV reports</text>
+    </g>
+  </g>
+
+  <text x="54" y="730" class="small">The selected checkpoint determines the model used. The diagram describes the application workflow, not a trained model's internal layer-by-layer graph.</text>
+</svg>
